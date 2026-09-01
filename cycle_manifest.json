@@ -1,0 +1,10 @@
+{
+    "name": "HA_8.1_",
+    "version": "8.1",
+    "cycle": [
+        "init",
+        "validate",
+        "execute",
+        "finalize"
+    ]
+}

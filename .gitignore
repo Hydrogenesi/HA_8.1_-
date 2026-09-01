@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+.env/
+
+# Diagnostics output
+diagnostics/*.log
+
+# Editor noise
+.vscode/
+.idea/
+
+# OS noise
+Thumbs.db
+.DS_Store
